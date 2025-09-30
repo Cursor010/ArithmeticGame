@@ -7,11 +7,11 @@
 #include <cmath>
 
 struct Bullet {
-    sf::Vector2f position;
-    sf::Vector2f velocity;
-    sf::RectangleShape shape;
-    bool active;
-    float speed;
+    sf::Vector2f position_;
+    sf::Vector2f velocity_;
+    sf::RectangleShape shape_;
+    bool active_;
+    float speed_;
 
     Bullet();
 };
@@ -28,7 +28,7 @@ public:
     bool checkCollision(const sf::Vector2f& targetPos, float radius) const;
 
 private:
-    std::vector<Bullet> bullets;
+    std::vector<Bullet> bullets_;
 };
 
-#endif // BULLET
+#endif

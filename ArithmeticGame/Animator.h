@@ -11,8 +11,7 @@ class Animator
 {
 public:
 
-    struct Animation
-    {
+    struct Animation {
         std::string name;
         const sf::Texture* texture;
 
@@ -22,18 +21,13 @@ public:
 
         Animation(std::string const& name, const sf::Texture* texture,
             sf::Time const& duration, bool looping)
-            : name(name), texture(texture), duration(duration), looping(looping)
-        {
-        }
+            : name(name), texture(texture), duration(duration), looping(looping) {}
 
         void addFrames(sf::Vector2i const& startFrom, sf::Vector2i const& frameSize,
-            sf::Vector2i const& framesOffset, unsigned int framesNumber, unsigned int rows)
-        {
+            sf::Vector2i const& framesOffset, unsigned int framesNumber, unsigned int rows) {
             sf::Vector2i current = startFrom;
-            for (unsigned int i = 0; i < rows; i++)
-            {
-                for (unsigned int j = 0; j < framesNumber; j++)
-                {
+            for (size_t i = 0; i < rows; i++) {
+                for (size_t j = 0; j < framesNumber; j++) {
                     frames.push_back(sf::IntRect(current.x, current.y, frameSize.x, frameSize.y));
                     current.x += framesOffset.x;
                 }
