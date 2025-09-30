@@ -10,7 +10,7 @@ RedDragon::RedDragon() : Dragon("Red", 60, 8, 15) {
 
 void RedDragon::generateNewQuestion() {
     srand(time(0));
-    int numElements = rand() % 2 + 2; // 2 или 3 элемента
+    int numElements = rand() % 2 + 2;
     int result;
     std::stringstream question;
 
@@ -18,7 +18,6 @@ void RedDragon::generateNewQuestion() {
         int a = rand() % 100 + 1;
         int b = rand() % 100 + 1;
 
-        // Обеспечиваем неотрицательный результат
         if (a < b) {
             std::swap(a, b);
         }
@@ -26,12 +25,10 @@ void RedDragon::generateNewQuestion() {
         question << a << " - " << b << " = ?";
     }
     else {
-        // Для трех чисел: a - b - c, гарантируем неотрицательный результат
-        int a = rand() % 100 + 50; // Начинаем с большего числа
+        int a = rand() % 100 + 50;
         int b = rand() % 50 + 1;
         int c = rand() % 50 + 1;
 
-        // Убеждаемся, что результат неотрицательный
         while (a - b - c < 0) {
             a = rand() % 100 + 50;
             b = rand() % 50 + 1;

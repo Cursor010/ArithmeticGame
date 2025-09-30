@@ -1,31 +1,31 @@
 #include "Attacker.h"
 
 Attacker::Attacker(int health, int attack)
-    : health(health), maxHealth(health), attackPower(attack) {}
+    : health_(health), maxHealth_(health), attackPower_(attack) {}
 
 void Attacker::attackTarget(Attacker* target) {
     if (target && target->isAlive()) {
-        target->takeDamage(attackPower);
+        target->takeDamage(attackPower_);
     }
 }
 
 bool Attacker::isAlive() const {
-    return health > 0;
+    return health_ > 0;
 }
 
 int Attacker::getHealth() const {
-    return health;
+    return health_;
 }
 
 int Attacker::getMaxHealth() const {
-    return maxHealth;
+    return maxHealth_;
 }
 
 int Attacker::getAttackPower() const {
-    return attackPower;
+    return attackPower_;
 }
 
 void Attacker::takeDamage(int damage) {
-    health -= damage;
-    if (health < 0) health = 0;
+    health_ -= damage;
+    if (health_ < 0) health_ = 0;
 }

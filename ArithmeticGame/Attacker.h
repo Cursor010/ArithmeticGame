@@ -4,11 +4,6 @@
 #include <string>
 
 class Attacker {
-protected:
-    int health;
-    int maxHealth;
-    int attackPower;
-
 public:
     enum Type {
         HERO,
@@ -24,17 +19,23 @@ public:
     virtual ~Attacker() = default;
 
     virtual bool isEnemy() const = 0;
+    bool isAlive() const;
+
     virtual Type getType() const = 0;
     virtual std::string getName() const = 0;
     virtual std::string getColor() const = 0;
     virtual int getExperienceReward() const = 0;
-
     int getHealth() const;
     int getMaxHealth() const;
     int getAttackPower() const;
-    bool isAlive() const;
+
     void takeDamage(int damage);
     void attackTarget(Attacker* target);
+
+protected:
+    int health_;
+    int maxHealth_;
+    int attackPower_;
 };
 
 #endif

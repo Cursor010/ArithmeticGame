@@ -13,34 +13,28 @@
     <Filter Include="UI">
       <UniqueIdentifier>{c54aa1a2-9c63-4a18-aff5-44b501ab7bb5}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Entities\Dragons">
+      <UniqueIdentifier>{e26eb9fd-22ff-41de-a24c-12a7f80954ed}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Entities\Trolls">
+      <UniqueIdentifier>{63c8b79f-577c-4343-b8d1-93bfc28a4d24}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Entities\Hero">
+      <UniqueIdentifier>{63d68e02-9efd-4250-8dd1-70cef8f66ad4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Entities\Base">
+      <UniqueIdentifier>{acd45ef2-ab40-4de3-aebd-0e40544fdc69}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Animator.cpp">
       <Filter>System</Filter>
     </ClCompile>
-    <ClCompile Include="Attacker.cpp">
-      <Filter>Entities</Filter>
-    </ClCompile>
-    <ClCompile Include="Enemy.cpp">
-      <Filter>Entities</Filter>
-    </ClCompile>
     <ClCompile Include="Bullet.cpp">
       <Filter>System</Filter>
     </ClCompile>
-    <ClCompile Include="FactorTroll.cpp">
-      <Filter>Entities</Filter>
-    </ClCompile>
-    <ClCompile Include="BlackDragon.cpp">
-      <Filter>Entities</Filter>
-    </ClCompile>
-    <ClCompile Include="Dragon.cpp">
-      <Filter>Entities</Filter>
-    </ClCompile>
     <ClCompile Include="Game.cpp">
       <Filter>Engine</Filter>
-    </ClCompile>
-    <ClCompile Include="GreenDragon.cpp">
-      <Filter>Entities</Filter>
     </ClCompile>
     <ClCompile Include="HealthBar.cpp">
       <Filter>UI</Filter>
@@ -48,52 +42,46 @@
     <ClCompile Include="TextDisplay.cpp">
       <Filter>UI</Filter>
     </ClCompile>
-    <ClCompile Include="Hero.cpp">
-      <Filter>Entities</Filter>
-    </ClCompile>
-    <ClCompile Include="NumberGuessTroll.cpp">
-      <Filter>Entities</Filter>
-    </ClCompile>
-    <ClCompile Include="PrimeTroll.cpp">
-      <Filter>Entities</Filter>
-    </ClCompile>
-    <ClCompile Include="RedDragon.cpp">
-      <Filter>Entities</Filter>
-    </ClCompile>
-    <ClCompile Include="Troll.cpp">
-      <Filter>Entities</Filter>
-    </ClCompile>
     <ClCompile Include="UIManager.cpp">
       <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="BlackDragon.cpp">
+      <Filter>Entities\Dragons</Filter>
+    </ClCompile>
+    <ClCompile Include="Dragon.cpp">
+      <Filter>Entities\Dragons</Filter>
+    </ClCompile>
+    <ClCompile Include="GreenDragon.cpp">
+      <Filter>Entities\Dragons</Filter>
+    </ClCompile>
+    <ClCompile Include="RedDragon.cpp">
+      <Filter>Entities\Dragons</Filter>
+    </ClCompile>
+    <ClCompile Include="FactorTroll.cpp">
+      <Filter>Entities\Trolls</Filter>
+    </ClCompile>
+    <ClCompile Include="NumberGuessTroll.cpp">
+      <Filter>Entities\Trolls</Filter>
+    </ClCompile>
+    <ClCompile Include="PrimeTroll.cpp">
+      <Filter>Entities\Trolls</Filter>
+    </ClCompile>
+    <ClCompile Include="Troll.cpp">
+      <Filter>Entities\Trolls</Filter>
+    </ClCompile>
+    <ClCompile Include="Hero.cpp">
+      <Filter>Entities\Hero</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy.cpp">
+      <Filter>Entities\Base</Filter>
+    </ClCompile>
+    <ClCompile Include="Attacker.cpp">
+      <Filter>Entities\Base</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Animator.h">
       <Filter>System</Filter>
-    </ClInclude>
-    <ClInclude Include="Attacker.h">
-      <Filter>Entities</Filter>
-    </ClInclude>
-    <ClInclude Include="BlackDragon.h">
-      <Filter>Entities</Filter>
-    </ClInclude>
-    <ClInclude Include="Dragon.h">
-      <Filter>Entities</Filter>
-    </ClInclude>
-    <ClInclude Include="Enemy.h">
-      <Filter>Entities</Filter>
-    </ClInclude>
-    <ClInclude Include="FactorTroll.h">
-      <Filter>Entities</Filter>
-    </ClInclude>
-    <ClInclude Include="GreenDragon.h">
-      <Filter>Entities</Filter>
-    </ClInclude>
-    <ClInclude Include="Hero.h">
-      <Filter>Entities</Filter>
-    </ClInclude>
-    <ClInclude Include="NumberGuessTroll.h">
-      <Filter>Entities</Filter>
     </ClInclude>
     <ClInclude Include="UIManager.h">
       <Filter>Engine</Filter>
@@ -110,14 +98,38 @@
     <ClInclude Include="Game.h">
       <Filter>Engine</Filter>
     </ClInclude>
-    <ClInclude Include="Troll.h">
-      <Filter>Entities</Filter>
+    <ClInclude Include="BlackDragon.h">
+      <Filter>Entities\Dragons</Filter>
+    </ClInclude>
+    <ClInclude Include="Dragon.h">
+      <Filter>Entities\Dragons</Filter>
+    </ClInclude>
+    <ClInclude Include="GreenDragon.h">
+      <Filter>Entities\Dragons</Filter>
     </ClInclude>
     <ClInclude Include="RedDragon.h">
-      <Filter>Entities</Filter>
+      <Filter>Entities\Dragons</Filter>
+    </ClInclude>
+    <ClInclude Include="FactorTroll.h">
+      <Filter>Entities\Trolls</Filter>
+    </ClInclude>
+    <ClInclude Include="NumberGuessTroll.h">
+      <Filter>Entities\Trolls</Filter>
     </ClInclude>
     <ClInclude Include="PrimeTroll.h">
-      <Filter>Entities</Filter>
+      <Filter>Entities\Trolls</Filter>
+    </ClInclude>
+    <ClInclude Include="Troll.h">
+      <Filter>Entities\Trolls</Filter>
+    </ClInclude>
+    <ClInclude Include="Hero.h">
+      <Filter>Entities\Hero</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy.h">
+      <Filter>Entities\Base</Filter>
+    </ClInclude>
+    <ClInclude Include="Attacker.h">
+      <Filter>Entities\Base</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

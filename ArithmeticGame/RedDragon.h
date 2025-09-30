@@ -3,10 +3,11 @@
 
 #include "Dragon.h"
 
-class RedDragon : public Dragon {
+class RedDragon final : public Dragon {
 public:
     RedDragon();
-    void generateNewQuestion() override;
+
+    void generateNewQuestion() override final;
 };
 
 #endif

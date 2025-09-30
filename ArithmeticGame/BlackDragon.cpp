@@ -10,7 +10,7 @@ BlackDragon::BlackDragon() : Dragon("Black", 70, 10, 20) {
 
 void BlackDragon::generateNewQuestion() {
     srand(time(0));
-    int numElements = rand() % 2 + 2; // 2 или 3 элемента
+    int numElements = rand() % 2 + 2; 
     int result;
     std::stringstream question;
 
@@ -21,7 +21,6 @@ void BlackDragon::generateNewQuestion() {
         question << a << " * " << b << " = ?";
     }
     else {
-        // Для трех чисел используем меньшие значения чтобы избежать слишком больших чисел
         int a = rand() % 8 + 1;
         int b = rand() % 8 + 1;
         int c = rand() % 8 + 1;

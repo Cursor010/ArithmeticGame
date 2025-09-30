@@ -1,18 +1,14 @@
 #include "Troll.h"
 
 Troll::Troll(const std::string& name, int health, int attack)
-    : Enemy(health, attack), _name(name) {}
-
-std::string Troll::getQuestion() const {
-    return _question;
-}
+    : Enemy(health, attack), name_(name) {}
 
 bool Troll::checkAnswer(const std::string& answer) const {
-    return answer == _answer;
+    return answer == answer_;
 }
 
 std::string Troll::getName() const {
-    return _name + " Troll";
+    return name_ + " Troll";
 }
 
 std::string Troll::getColor() const {
@@ -20,9 +16,9 @@ std::string Troll::getColor() const {
 }
 
 void Troll::setAnswer(const std::string& answer) {
-    _answer = answer;
+    answer_ = answer;
 }
 
 void Troll::setQuestion(const std::string& question) {
-    _question = question;
+    quest_ = question;
 }

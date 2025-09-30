@@ -5,20 +5,8 @@
 #include <algorithm>
 #include <cmath>
 
-FactorTroll::FactorTroll() : Enemy(50, 7) {
+FactorTroll::FactorTroll() : Troll("FactorTroll", 50, 7) {
     generateNewQuestion();
-}
-
-bool FactorTroll::isEnemy() const {
-    return true;
-}
-
-Attacker::Type FactorTroll::getType() const {
-    return Attacker::FACTOR_TROLL;
-}
-
-std::string FactorTroll::getQuestion() const {
-    return _quest;
 }
 
 bool FactorTroll::checkAnswer(const std::string& answer) const {
@@ -39,19 +27,15 @@ bool FactorTroll::checkAnswer(const std::string& answer) const {
     }
 
     std::vector<int> sortedUser = userFactors;
-    std::vector<int> sortedCorrect = _factors;
+    std::vector<int> sortedCorrect = factors_;
     std::sort(sortedUser.begin(), sortedUser.end());
     std::sort(sortedCorrect.begin(), sortedCorrect.end());
 
     return sortedUser == sortedCorrect;
 }
 
-std::string FactorTroll::getName() const {
-    return "Factor Troll";
-}
-
-std::string FactorTroll::getColor() const {
-    return "Purple";
+Attacker::Type FactorTroll::getType() const {
+    return Attacker::FACTOR_TROLL;
 }
 
 int FactorTroll::getExperienceReward() const {
@@ -60,13 +44,13 @@ int FactorTroll::getExperienceReward() const {
 
 void FactorTroll::generateNewQuestion() {
     srand(time(0));
-    _number = rand() % 30 + 10;
-    _factors = findFactors(_number);
+    number_ = rand() % 30 + 10;
+    factors_ = findFactors(number_);
 
     std::stringstream question;
-    question << "Factors of " << _number << "?\n\t (comma separated)";
-    _quest = question.str();
-    _answer = factorsToString(_factors);
+    question << "Factors of " << number_ << "?\n\t (comma separated)";
+    quest_ = question.str();
+    answer_ = factorsToString(factors_);
 }
 
 std::vector<int> FactorTroll::findFactors(int n) const {
