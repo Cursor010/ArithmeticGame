@@ -1,0 +1,42 @@
+﻿  Animator.cpp
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\Animator.cpp(87,40): warning C4267: =: преобразование из "size_t" в "unsigned short"; возможна потеря данных
+  Attacker.cpp
+  BlackDragon.cpp
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\BlackDragon.cpp(12,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Bullet.cpp
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\Bullet.cpp(71,24): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+  Dragon.cpp
+  Enemy.cpp
+  FactorTroll.cpp
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\FactorTroll.cpp(62,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Game.cpp
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\Game.cpp(86,82): warning C4244: аргумент: преобразование "T" в "float", возможна потеря данных
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\Game.cpp(86,82): warning C4244:         with
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\Game.cpp(86,82): warning C4244:         [
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\Game.cpp(86,82): warning C4244:             T=unsigned int
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\Game.cpp(86,82): warning C4244:         ]
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\Game.cpp(86,52): warning C4244: аргумент: преобразование "T" в "float", возможна потеря данных
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\Game.cpp(86,52): warning C4244:         with
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\Game.cpp(86,52): warning C4244:         [
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\Game.cpp(86,52): warning C4244:             T=unsigned int
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\Game.cpp(86,52): warning C4244:         ]
+  GreenDragon.cpp
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\GreenDragon.cpp(12,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  HealthBar.cpp
+  Hero.cpp
+  NumberGuessTroll.cpp
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\NumberGuessTroll.cpp(45,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  PrimeTroll.cpp
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\PrimeTroll.cpp(114,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  RedDragon.cpp
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\RedDragon.cpp(12,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  TextDisplay.cpp
+  Troll.cpp
+  UIManager.cpp
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\UIManager.cpp(144,81): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\UIManager.cpp(144,60): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\UIManager.cpp(148,85): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\Projects_C++\ArithmeticGame\ArithmeticGame\UIManager.cpp(148,63): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+  Создание кода...
+  LINK : не найден или не выполнена сборка D:\Projects_C++\ArithmeticGame\x64\Debug\ArithmeticGame.exe при последней инкрементной компоновке; выполняется полная компоновка
+  ArithmeticGame.vcxproj -> D:\Projects_C++\ArithmeticGame\x64\Debug\ArithmeticGame.exe
